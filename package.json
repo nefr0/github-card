@@ -1,6 +1,7 @@
 {
   "name": "github-card",
   "version": "0.1.0",
+  "license": "SEE LICENSE IN LICENSE",
   "private": true,
   "dependencies": {
     "axios": "^0.18.0",
